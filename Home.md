@@ -12,6 +12,7 @@ The I/O Diagnostics card latches the state of the data bus and N lines whenever 
 | IN / OUT | Whether the operation was in INP or OUT instruction |
 | Q | State of the 'Q' line when the I/O operation occurred |
 | WAIT | State of the CPU WAIT line when SW1 is in the ON position |
+| D7-D0 | State of the CPU Data Bus when the I/O operation occurred |
 
 ## Controls
 
